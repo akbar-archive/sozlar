@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-ink: #102a43;
+  --brand-bg: #f7fafc;
+  --brand-accent: #1f6feb;
+  --brand-surface: #ffffff;
+  --brand-success: #0e9f6e;
+  --brand-danger: #dc2626;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--brand-ink);
+  font-family: Manrope, system-ui, sans-serif;
+  background:
+    radial-gradient(circle at 0% 0%, rgba(56, 139, 253, 0.24), transparent 44%),
+    radial-gradient(circle at 100% 10%, rgba(30, 64, 175, 0.16), transparent 40%),
+    linear-gradient(180deg, #eef6ff 0%, #f5f9ff 52%, #f7fbff 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.card-surface {
+  @apply rounded-3xl border border-slate-200 bg-white/80 shadow-soft backdrop-blur-sm;
+}
+
+.page-shell {
+  @apply mx-auto min-h-screen w-full max-w-6xl px-4 py-5 md:px-6 md:py-8;
+}
